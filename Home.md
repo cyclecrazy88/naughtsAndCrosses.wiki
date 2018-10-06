@@ -12,3 +12,4 @@ A computer player will randomly select an item for each possible move.
 * Each image is clickable and will send request to the server to deduce if the next requested move can be made. * The result is then automatically updated on the screen with for the user to see.
 
 Image of the completed game.
+![Preview Image for Game](https://github.com/cyclecrazy88/naughtsAndCrosses/blob/master/Preview.png)
