@@ -16,8 +16,8 @@ A computer player will randomly select an item for each possible move.
 * An average for the player result (counters played) per use is displayed.
 * Calculations for individual games are visible, each game as an index representing it's game number.
 
-Image of the completed game.
+### Image of the completed game.
 ![Preview Image for Game](https://github.com/cyclecrazy88/naughtsAndCrosses/blob/master/Preview.png)
 
-Image of computed game with running preview.
+### Image of computed game with running preview.
 ![Noughts and Crosses Game - With Game Summary](https://github.com/cyclecrazy88/naughtsAndCrosses/blob/master/previewView.png)
