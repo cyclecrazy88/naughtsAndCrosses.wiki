@@ -11,7 +11,7 @@ A computer player will randomly select an item for each possible move.
 * A simple look up is made in the browser to display a message to the user and indicate if a game has been completed or not. Once completed, a message is displayed to inform the user.
 * Each image is clickable and will send request to the server to deduce if the next requested move can be made. * The result is then automatically updated on the screen with for the user to see.
 
-Summary Details:
+## Summary Details
 * In the folder 'gameData' is a number of JSON files. 
 * An average for the player result (counters played) per use is displayed.
 * Calculations for individual games are visible, each game as an index representing it's game number.
