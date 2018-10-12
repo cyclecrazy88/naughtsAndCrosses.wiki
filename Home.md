@@ -2,6 +2,9 @@
 
 The game of Naughts and crosses is a simplistic example of the game with a PHP server for most of the calculations (including a computer player) and a simply HTML, CSS, JavaScript interface to support the player.
 
+# Permissions
+To run this application it needs read/write permissions to its local directory in order to be able to create a directory mkdir ('./gameData') and to be able to write files '.json' files within the directory.
+
 ## PHP Server.
 * Control of the ‘game’ is centrally controlled by a text file in the directory ‘gameData’.
 * Each game has it’s own ‘name’, which allows the server to control the game and be persistant with regards to it’s name.
